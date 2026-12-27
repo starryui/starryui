@@ -132,6 +132,10 @@ export const themeSandstone: StarryUITheme = {
     '&[data-pressed="1"], &[data-pressed="1"]:hover': {
      backgroundColor: 'var(--theme3)',
     },
+    'button&:disabled, button&:disabled:hover': {
+     backgroundColor: 'var(--theme6)',
+     cursor: 'not-allowed',
+    },
     '& div[data-starryui-trait="buttonImage"]': {
      backgroundSize: '100%',
      height: 'var(--dimension3)',
