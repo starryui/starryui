@@ -123,14 +123,18 @@ export const themeSandstone: StarryUITheme = {
      padding: 'var(--dimension2)',
      whiteSpace: 'nowrap',
     },
-    '&:hover': {
+    '&:where(:not(:disabled)):hover': {
      backgroundColor: 'var(--theme3)',
     },
-    '&:active': {
+    '&:where(:not(:disabled)):active': {
      backgroundColor: 'var(--theme0)',
     },
-    '&[data-pressed="1"], &[data-pressed="1"]:hover': {
+    '&:where(:not(:disabled))[data-pressed="1"], &:where(:not(:disabled))[data-pressed="1"]:hover': {
      backgroundColor: 'var(--theme3)',
+    },
+    '&:disabled': {
+     backgroundColor: 'var(--theme6)',
+     cursor: 'not-allowed',
     },
     '& div[data-starryui-trait="buttonImage"]': {
      backgroundSize: '100%',
